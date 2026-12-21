@@ -3,9 +3,6 @@ Data Cleaning & Visualization Project
 =====================================
 Pipeline: raw messy data -> audit -> clean -> visualize -> dashboard -> report
 
-Run:   python data_cleaning_project.py                 (uses a built-in messy sample dataset)
-       python data_cleaning_project.py my_data.csv     (audit-only mode for your own CSV, see audit())
-
 Requires: pandas, numpy, matplotlib, seaborn
 """
 import sys
